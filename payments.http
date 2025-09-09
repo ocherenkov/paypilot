@@ -1,0 +1,16 @@
+@base = https://laravel.test.joinup-task.orb.local/
+@provider = fakepay
+@secret = secret
+@amount = 100
+@currency = USD
+
+
+
+### create payment
+POST {{base}}/api/v1/payments/{{provider}}
+Content-Type: application/json
+
+{
+  "amount": {{amount}},
+  "currency": "{{currency}}"
+}

@@ -35,4 +35,8 @@ return [
         ],
     ],
 
+    'fakepay' => [
+        'secret' => env('FAKEPAY_SECRET'),
+    ],
+
 ];
